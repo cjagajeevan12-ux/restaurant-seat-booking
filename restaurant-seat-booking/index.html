@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f4ee">
+  <title>Juniper &amp; Stone — Supper, saved.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">J<span>·</span>S</span><span class="brand-name">JUNIPER <i>&amp;</i> STONE</span></a>
+    <nav><a href="#experience">The experience</a><a href="#reserve">Reserve a table</a></nav>
+    <button class="owner-link" id="ownerOpen"><span class="lock-icon">⌑</span> Owner login</button>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content"><span class="eyebrow"><span class="eyebrow-line"></span> A NEIGHBOURHOOD SUPPER CLUB</span>
+        <h1>Good food.<br>Good company.<br><em>Your table.</em></h1>
+        <p>Settle in for a seasonal menu, a little candlelight, and the kind of evening that stays with you.</p>
+        <a class="button button-dark" href="#reserve">Find your table <span>↗</span></a>
+        <div class="hero-note"><span class="note-dot"></span> Tables are limited. Evenings are not.</div>
+      </div>
+      <div class="hero-image"><div class="image-overlay"></div><div class="image-caption"><span>DINNER, AT ITS OWN PACE</span><span>EST. MMXXI&nbsp; · &nbsp;BROOKLYN, NY</span></div><div class="image-stamp">A good<br>evening<br>begins here.</div></div>
+      <div class="hero-index">01 <span></span> 03</div>
+    </section>
+
+    <section class="intro" id="experience"><span class="intro-index">OUR TABLE, YOURS</span><p>Long dinners. Seasonal plates. A room that makes strangers feel like regulars. <em>We saved you a seat.</em></p><div class="intro-tag">GOOD THINGS<br>TAKE A SEAT <span>↘</span></div></section>
+
+    <section class="booking-section" id="reserve">
+      <div class="booking-heading"><div><span class="eyebrow"><span class="eyebrow-line"></span> MAKE AN EVENING OF IT</span><h2>Pull up a chair.</h2></div><p>Pick your night, choose your corner,<br>and let us take care of the rest.</p></div>
+      <div class="booking-layout">
+        <div class="booking-form-card">
+          <div class="form-topline"><span>01 — YOUR EVENING</span><span>4 SECTIONS · 80 SEATS</span></div>
+          <form id="bookingForm">
+            <div class="form-row"><label class="field"><span>CHOOSE A DATE</span><input type="date" id="bookingDate" required></label><label class="field"><span>ARRIVAL TIME</span><select id="bookingTime" required><option value="">Select a time</option><option>5:00 PM</option><option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option></select></label></div>
+            <div class="field"><span>CHOOSE YOUR SECTION</span><div class="section-grid" id="sectionGrid"></div><div class="legend"><span><i class="legend-dot open"></i> Seats available</span><span><i class="legend-dot full"></i> Fully booked</span></div></div>
+            <div class="form-row"><label class="field"><span>HOW MANY SEATS?</span><select id="seatCount"><option value="1">1 seat</option><option value="2" selected>2 seats</option><option value="3">3 seats</option><option value="4">4 seats</option><option value="5">5 seats</option><option value="6">6 seats</option><option value="7">7 seats</option><option value="8">8 seats</option></select></label><div class="price-preview"><span>RESERVATION TOTAL</span><strong id="priceText">₹0</strong></div></div>
+            <div class="form-row"><label class="field"><span>YOUR NAME</span><input type="text" id="guestName" placeholder="How should we greet you?" required></label><label class="field"><span>PHONE NUMBER</span><input type="tel" id="guestPhone" placeholder="For reservation updates" required></label></div>
+            <label class="field email-field"><span>EMAIL ADDRESS</span><input type="email" id="guestEmail" placeholder="you@example.com" required></label>
+            <button class="button button-dark submit-button" type="submit">Reserve my seats <span>↗</span></button>
+            <div class="form-footnote"><span>⌑</span> No payment collected online. The restaurant will confirm your reservation.</div>
+          </form>
+        </div>
+        <aside class="booking-aside"><div class="aside-photo"><span class="photo-label">FROM OUR KITCHEN</span><div class="photo-note">Make time<br>for the table.</div></div><div class="aside-details"><div><span>DINNER HOURS</span><strong>Tue — Sun <i>·</i> 5 pm — 10 pm</strong></div><div><span>NEED A HAND?</span><strong>Call us <i>·</i> (718) 555-0142</strong></div></div><div class="aside-quote">“The best nights are<br>the ones that linger.”<span>— THE JUNIPER CREW</span></div></aside>
+      </div>
+    </section>
+    <section class="closing"><span class="eyebrow">SAVE ROOM FOR ONE MORE STORY</span><h2>The table is better<br><em>when you're at it.</em></h2><a href="#reserve">Find a night <span>↗</span></a></section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">J<span>·</span>S</span><span class="brand-name">JUNIPER <i>&amp;</i> STONE</span></a><span>Good food. Good company. Always.</span><span>© 2025 JUNIPER &amp; STONE</span></footer>
+
+  <div class="modal-backdrop" id="ownerModal" aria-hidden="true"><div class="modal owner-modal"><button class="modal-close" data-close="ownerModal">×</button><span class="eyebrow"><span class="eyebrow-line"></span> RESTAURANT DASHBOARD</span><h2>Welcome back.</h2><p class="modal-sub">Sign in to manage your reservations and pricing.</p><form id="loginForm"><label class="field"><span>OWNER EMAIL</span><input id="ownerEmail" type="email" placeholder="owner@restaurant.com" required></label><label class="field"><span>PASSWORD</span><input id="ownerPassword" type="password" placeholder="Enter password" required></label><button class="button button-dark submit-button">Sign in <span>↗</span></button></form><div class="demo-note">Demo access: <b>owner@juniperstone.com</b> / <b>juniper123</b></div></div></div>
+  <div class="modal-backdrop" id="dashboardModal" aria-hidden="true"><div class="modal dashboard-modal"><button class="modal-close" data-close="dashboardModal">×</button><span class="eyebrow"><span class="eyebrow-line"></span> THE OWNER'S ROOM</span><h2>Your reservations.</h2><div class="dashboard-tabs"><button class="tab active" data-tab="bookingsPanel">Bookings <span id="bookingCount">0</span></button><button class="tab" data-tab="settingsPanel">Settings</button></div><div class="tab-panel" id="bookingsPanel"><div class="dashboard-stats"><div><span>TONIGHT'S GUESTS</span><strong id="tonightGuests">0</strong></div><div><span>SEATS RESERVED</span><strong id="totalSeats">0 <i>/ 80</i></strong></div><div><span>EXPECTED TOTAL</span><strong id="expectedTotal">₹0</strong></div></div><div class="table-wrap"><table><thead><tr><th>GUEST</th><th>DATE &amp; TIME</th><th>SECTION</th><th>SEATS</th><th>TOTAL</th><th></th></tr></thead><tbody id="bookingRows"></tbody></table></div></div><div class="tab-panel hidden" id="settingsPanel"><h3>Reservation pricing</h3><p>Set the price per seat. Guests will see the total before they book.</p><div class="pricing-grid" id="pricingGrid"></div><button class="button button-dark" id="savePricing">Save pricing <span>↗</span></button><div class="settings-hint">The four sections each hold up to 20 guests per time slot.</div></div></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
